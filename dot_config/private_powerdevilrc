@@ -1,0 +1,24 @@
+[AC][Display]
+DisplayBrightness=75
+UseProfileSpecificDisplayBrightness=true
+
+[AC][Performance]
+PowerProfile=balanced
+
+[AC][RunScript]
+ProfileLoadCommand=kscreen-doctor output.eDP-1.mode.1920x1080@144
+ProfileUnloadCommand=kscreen-doctor output.eDP-1.mode.1920x1080@60
+
+[AC][SuspendAndShutdown]
+AutoSuspendAction=0
+LidAction=0
+
+[Battery][Display]
+DisplayBrightness=50
+UseProfileSpecificDisplayBrightness=true
+
+[Battery][Performance]
+PowerProfile=power-saver
+
+[LowBattery][Performance]
+PowerProfile=power-saver

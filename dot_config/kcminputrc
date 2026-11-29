@@ -1,0 +1,20 @@
+[Keyboard]
+NumLock=0
+
+[Libinput][1739][52781][SYNA2BA6:00 06CB:CE2D Touchpad]
+NaturalScroll=true
+
+[Libinput][3793][30753][BYX Tablet Device]
+LeftHanded=true
+
+[Libinput][43172][8789][YJX-CHIP USB MOUSE Mouse]
+PointerAccelerationProfile=1
+
+[Libinput][43173][8789][YJX-CHIP USB Receiver Mouse]
+PointerAccelerationProfile=1
+
+[Mouse]
+cursorTheme=Bibata-Modern-Ice
+
+[Tablet]
+SyncWithMouse=false

@@ -1,0 +1,9 @@
+# Managed by chezmoi — source: dotfiles/dot_gitconfig.tmpl
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = "Gabriel \"Snywy\" Furtado"
+	email = "gfcleao@gmail.com"

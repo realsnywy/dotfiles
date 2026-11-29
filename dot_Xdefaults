@@ -1,0 +1,4 @@
+xrenoise.use_xcursors:	1
+xrenoise.display:	:0
+xrenoise.display_resource:	0x00,0x00,0xC0,0x4E,0x4B,0x4C,0x6B,0xF1
+xrenoise.executable_path:	/usr/bin/renoise

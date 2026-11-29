@@ -1,0 +1,6 @@
+# Managed by chezmoi — edit the source repo, then run `chezmoi apply`.
+source /usr/share/cachyos-zsh-config/cachyos-config.zsh
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/snywy/.lmstudio/bin"
+

@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------------------
+# Repo metadata — never copy these into $HOME
+# ---------------------------------------------------------------------------
+README.md
+LICENSE
+bootstrap.sh
+scripts/
+.gitattributes
+.gitignore
+.git/
+.chezmoiignore
+
+# ---------------------------------------------------------------------------
+# Secrets / credentials — NEVER commit these
+# ---------------------------------------------------------------------------
+.ssh/
+.gnupg/
+.config/rclone/
+.config/opencode/service.json
+.config/kdeconnect/
+.config/pulse/
+.config/sunshine/credentials/
+.config/sunshine/grids/
+
+# ---------------------------------------------------------------------------
+# Logs, caches, and machine-specific state
+# ---------------------------------------------------------------------------
+.cache/
+.local/share/
+.local/state/
+.config/obs-studio/
+.config/discord/
+.config/BraveSoftware/
+.config/Signal/
+.config/Code/CachedData/
+.config/Code/logs/
+.config/Code/User/workspaceStorage/
+.config/VSCodium/CachedData/
+.config/VSCodium/logs/
+.config/VSCodium/User/workspaceStorage/
+.config/qBittorrent/
+.config/ghb/*.log*
+.config/ghb/*.pid*
+.config/sunshine/*.log*
+.config/fish/fish_variables

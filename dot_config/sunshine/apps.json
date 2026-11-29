@@ -1,0 +1,214 @@
+{
+    "env": {
+        "PATH": "$(PATH):$(HOME)/.local/bin"
+    },
+    "apps": [
+        {
+            "name": "Desktop",
+            "image-path": "desktop.png"
+        },
+        {
+            "name": "Low Res Desktop",
+            "image-path": "desktop.png",
+            "prep-cmd": [
+                {
+                    "do": "xrandr --output HDMI-1 --mode 1920x1080",
+                    "undo": "xrandr --output HDMI-1 --mode 1920x1200"
+                }
+            ]
+        },
+        {
+            "name": "Steam Big Picture",
+            "detached": [
+                "setsid steam steam://open/bigpicture"
+            ],
+            "prep-cmd": [
+                {
+                    "do": "",
+                    "undo": "setsid steam steam://close/bigpicture"
+                }
+            ],
+            "image-path": "steam.png"
+        },
+        {
+            "name": "Terraria",
+            "cmd": "steam -bigpicture steam://rungameid/105600",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/105600.png"
+        },
+        {
+            "name": "RetroArch",
+            "cmd": "steam -bigpicture steam://rungameid/1118310",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/1118310.png"
+        },
+        {
+            "name": "Sonic Racing: CrossWorlds",
+            "cmd": "steam -bigpicture steam://rungameid/2486820",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/2486820.png"
+        },
+        {
+            "name": "Lil Gator Game",
+            "cmd": "steam -bigpicture steam://rungameid/1586800",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/1586800.png"
+        },
+        {
+            "name": "Bugsnax",
+            "cmd": "steam -bigpicture steam://rungameid/674140",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/674140.png"
+        },
+        {
+            "name": "R.E.P.O.",
+            "cmd": "steam -bigpicture steam://rungameid/3241660",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/3241660.png"
+        },
+        {
+            "name": "VRChat",
+            "cmd": "steam -bigpicture steam://rungameid/438100",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/438100.png"
+        },
+        {
+            "name": "The Binding of Isaac: Rebirth",
+            "cmd": "steam -bigpicture steam://rungameid/250900",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/250900.png"
+        },
+        {
+            "name": "Garry's Mod",
+            "cmd": "steam -bigpicture steam://rungameid/4000",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/4000.png"
+        },
+        {
+            "name": "WEBFISHING",
+            "cmd": "steam -bigpicture steam://rungameid/3146520",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/3146520.png"
+        },
+        {
+            "name": "Delivery & Beyond",
+            "cmd": "steam -bigpicture steam://rungameid/3376480",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/3376480.png"
+        },
+        {
+            "name": "Big Walk",
+            "cmd": "steam -bigpicture steam://rungameid/1478500",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/1478500.png"
+        },
+        {
+            "name": "Left 4 Dead 2",
+            "cmd": "steam -bigpicture steam://rungameid/550",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/550.png"
+        },
+        {
+            "name": "Half-Life",
+            "cmd": "steam -bigpicture steam://rungameid/70",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/70.png"
+        },
+        {
+            "name": "Quake II RTX",
+            "cmd": "steam -bigpicture steam://rungameid/1089130",
+            "output": "",
+            "detached": [],
+            "elevated": false,
+            "hidden": "true",
+            "wait-all": true,
+            "exit-timeout": 5,
+            "auto-detach": false,
+            "image-path": "/home/snywy/.config/sunshine/grids/1089130.png"
+        }
+    ]
+}
