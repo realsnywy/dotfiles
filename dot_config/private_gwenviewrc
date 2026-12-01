@@ -2,26 +2,26 @@
 LastUsedVersion=210800
 
 [Recent Files]
-File1[$e]=$HOME/Downloads/Snyver (Pooltoy).png
-File10[$e]=/mnt/sny-ssd/MultiMC/instances/Namoricos/minecraft/screenshots/2026-11-27_20.48.06.png
-File2[$e]=$HOME/.local/share/icons/Affinity.svg
-File3[$e]=$HOME/rclone/dropbox/Images/Art Thingies/Affinity Drawings/Exports/Snywy (Logo + Text, Horizontal).png
-File4[$e]=$HOME/rclone/drive/Pictures/Comms/Berry Wolf/Snywy (Icon).png
-File5[$e]=$HOME/rclone/drive/Pictures/Comms/Blokko/Hackerman.png
-File6[$e]=$HOME/rclone/drive/Pictures/Comms/Yoni/Snywy (Icon Shaded).png
-File7[$e]=$HOME/Pictures/Ref Sheets/Snywy.png
-File8[$e]=/mnt/sny-ssd/Sny's Files/Games/SegaSonic/segasonic.png
-File9[$e]=/mnt/sny-ssd/Sny's Files/Games/SegaSonic/input_prompts.bmp
-Name1[$e]=Snyver (Pooltoy).png
-Name10[$e]=2026-11-27_20.48.06.png
-Name2[$e]=Affinity.svg
-Name3[$e]=Snywy (Logo + Text, Horizontal).png
-Name4[$e]=Snywy (Icon).png
-Name5[$e]=Hackerman.png
-Name6[$e]=Snywy (Icon Shaded).png
-Name7[$e]=Snywy.png
-Name8[$e]=segasonic.png
-Name9[$e]=input_prompts.bmp
+File1[$e]=$HOME/rclone/drive/Pictures/Comms/Yoni/Snywy (Icon Shaded).png
+File10[$e]=$HOME/Pictures/Ref Sheets/Snywy.png
+File2[$e]=/mnt/sny-ssd/Sny's Files/Games/SegaSonic/segasonic.png
+File3[$e]=/mnt/sny-ssd/Sny's Files/Games/SegaSonic/input_prompts.bmp
+File4[$e]=/mnt/sny-ssd/MultiMC/instances/Namoricos/minecraft/screenshots/2026-11-27_20.48.06.png
+File5[$e]=$HOME/Downloads/IMG-20261128-WA0000.jpg
+File6[$e]=$HOME/Pictures/Snyver (Pooltoy).png
+File7[$e]=$HOME/Pictures/Screenshots/Screenshot_20261129_200623.png
+File8[$e]=$HOME/Pictures/Ref Sheets/Snyver.png
+File9[$e]=$HOME/Pictures/Snywy (Fursuit Ref).png
+Name1[$e]=Snywy (Icon Shaded).png
+Name10[$e]=Snywy.png
+Name2[$e]=segasonic.png
+Name3[$e]=input_prompts.bmp
+Name4[$e]=2026-11-27_20.48.06.png
+Name5[$e]=IMG-20261128-WA0000.jpg
+Name6[$e]=Snyver (Pooltoy).png
+Name7[$e]=Screenshot_20261129_200623.png
+Name8[$e]=Snyver.png
+Name9[$e]=Snywy (Fursuit Ref).png
 
 [SideBar]
 InformationSplitterSizes=208,247
