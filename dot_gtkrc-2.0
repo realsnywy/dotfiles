@@ -10,7 +10,7 @@ gtk-cursor-blink=1
 gtk-cursor-theme-size=24
 gtk-cursor-theme-name="Bibata-Modern-Ice"
 gtk-sound-theme-name="ocean"
-gtk-icon-theme-name="Tela-circle-green"
+gtk-icon-theme-name="Papirus-Dark"
 gtk-font-name="Inter,  10"
 
 gtk-modules=appmenu-gtk-module

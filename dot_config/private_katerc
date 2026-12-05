@@ -20,7 +20,7 @@ Text Font Features=
 Word Wrap Marker=false
 
 [MainWindow]
-2 screens: Height=729
+2 screens: Height=724
 2 screens: Width=1106
 
 [filetree]
@@ -33,3 +33,28 @@ showFullPathOnRoots=false
 showToolbar=true
 sortRole=0
 viewShade=77,46,91
+
+[lspclient]
+AllowedServerCommandLines=/usr/bin/marksman server
+AutoHover=true
+AutoImport=true
+BlockedServerCommandLines=
+CompletionDocumentation=true
+CompletionParens=true
+Diagnostics=true
+FormatOnSave=false
+HighlightGoto=true
+HighlightSymbol=true
+IncrementalSync=false
+InlayHints=false
+Messages=true
+ReferencesDeclaration=true
+SemanticHighlighting=true
+ServerConfiguration=
+ShowCompletions=true
+SignatureHelp=true
+SymbolDetails=false
+SymbolExpand=true
+SymbolSort=false
+SymbolTree=true
+TypeFormatting=false

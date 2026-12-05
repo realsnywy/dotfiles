@@ -51,7 +51,7 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.5},{"width":0.5}]}
 
 [Tiling][d1c2f82a-a461-40f2-b48e-c213b1daca84][f28b6a6e-1596-487a-ab69-ab08c08fb437]
 padding=8
-tiles={"layoutDirection":"horizontal","tiles":[{"width":0.45625},{"width":0.54375}]}
+tiles={"layoutDirection":"horizontal","tiles":[{"layoutDirection":"vertical","tiles":[{"height":0.42962962962962964},{"height":0.5703703703703704}],"width":0.55},{"width":0.44999999999999996}]}
 
 [Tiling][e8fa80ba-ce9b-4271-ae0e-2bf7265f11c0][]
 padding=4
@@ -69,7 +69,7 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 Scale=1
 
 [org.kde.kdecoration2]
-BorderSize=Normal
+BorderSize=None
 BorderSizeAuto=false
 ButtonsOnLeft=MFSE
 ButtonsOnRight=HIAX

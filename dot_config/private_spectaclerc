@@ -1,9 +1,13 @@
 [Annotations]
-annotationToolType=3
+annotationToolType=5
 
 [ImageSave]
-lastImageSaveLocation=file:///home/snywy/Pictures/Screenshots/Screenshot_20261129_200623.png
+lastImageSaveLocation=file:///home/snywy/Pictures/Screenshots/Screenshot_20261203_192124.png
 translatedScreenshotsFolder=Screenshots
 
 [VideoSave]
 translatedScreencastsFolder=Screencasts
+
+[ViewerWindow]
+2 screens: Height=567
+2 screens: Width=748

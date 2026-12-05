@@ -3,5 +3,8 @@
   "theme": {
     "name": "system"
   },
-  "animations": true
+  "animations": true,
+  "session": {
+    "thinking": "hide"
+  }
 }
