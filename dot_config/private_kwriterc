@@ -73,5 +73,5 @@ Word Completion Minimal Word Length=3
 Word Completion Remove Tail=true
 
 [MainWindow]
-2 screens: Height=1010
-2 screens: Width=3830
+2 screens: Height=885
+2 screens: Width=1432

@@ -10,6 +10,7 @@ thickness=44
 
 [PlasmaViews][Panel 46]
 floating=1
+panelOpacity=1
 shell=org.kde.plasma.desktop
 
 [PlasmaViews][Panel 46][Defaults]
@@ -18,6 +19,7 @@ thickness=27
 [PlasmaViews][Panel 72]
 floating=1
 panelLengthMode=1
+panelOpacity=1
 panelVisibility=1
 shell=org.kde.plasma.desktop
 

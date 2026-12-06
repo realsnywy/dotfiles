@@ -2,26 +2,26 @@
 LastUsedVersion=210800
 
 [Recent Files]
-File1[$e]=$HOME/Downloads/Snywy (Logo).svg
-File10[$e]=$HOME/Pictures/Ref Sheets/Snywy.png
-File2[$e]=$HOME/Downloads/IMG-20261128-WA0000.jpg
-File3[$e]=$HOME/rclone/dropbox/02_Projetos/Arte/Art Thingies/Neshyram/Astrakarma.svg
-File4[$e]=$HOME/rclone/dropbox/02_Projetos/Arte/Art Thingies/Neshyram/VTuber Logo.svg
-File5[$e]=$HOME/Downloads/proto/pfp.jpg
-File6[$e]=$HOME/Downloads/proto/pfp-sample.png
-File7[$e]=$HOME/Pictures/Snywy (Fursuit Ref).png
-File8[$e]=$HOME/Pictures/Ref Sheets/Snyver.png
-File9[$e]=$HOME/Pictures/Ref Sheets/Sny.png
-Name1[$e]=Snywy (Logo).svg
-Name10[$e]=Snywy.png
-Name2[$e]=IMG-20261128-WA0000.jpg
-Name3[$e]=Astrakarma.svg
-Name4[$e]=VTuber Logo.svg
-Name5[$e]=pfp.jpg
-Name6[$e]=pfp-sample.png
-Name7[$e]=Snywy (Fursuit Ref).png
-Name8[$e]=Snyver.png
-Name9[$e]=Sny.png
+File1[$e]=$HOME/Downloads/IMG-20261128-WA0000.jpg
+File10[$e]=$HOME/Pictures/Wallpapers/Snywy (Lockscreen).png
+File2[$e]=$HOME/rclone/dropbox/02_Projetos/Arte/Art Thingies/Neshyram/Astrakarma.svg
+File3[$e]=$HOME/rclone/dropbox/02_Projetos/Arte/Art Thingies/Neshyram/VTuber Logo.svg
+File4[$e]=$HOME/Downloads/proto/pfp.jpg
+File5[$e]=$HOME/Downloads/proto/pfp-sample.png
+File6[$e]=$HOME/Pictures/Snywy (Fursuit Ref).png
+File7[$e]=$HOME/Pictures/Ref Sheets/Snyver.png
+File8[$e]=$HOME/Pictures/Ref Sheets/Sny.png
+File9[$e]=$HOME/Pictures/Ref Sheets/Snywy.png
+Name1[$e]=IMG-20261128-WA0000.jpg
+Name10[$e]=Snywy (Lockscreen).png
+Name2[$e]=Astrakarma.svg
+Name3[$e]=VTuber Logo.svg
+Name4[$e]=pfp.jpg
+Name5[$e]=pfp-sample.png
+Name6[$e]=Snywy (Fursuit Ref).png
+Name7[$e]=Snyver.png
+Name8[$e]=Sny.png
+Name9[$e]=Snywy.png
 
 [SideBar]
 InformationSplitterSizes=208,247

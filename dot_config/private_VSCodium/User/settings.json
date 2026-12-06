@@ -125,4 +125,5 @@
   "codesnap.target": "window",
   "codesnap.transparentBackground": true,
   "terminal.integrated.fontLigatures.enabled": true,
+  "liveServer.settings.donotVerifyTags": true,
 }

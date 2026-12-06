@@ -5,5 +5,5 @@
 	process = git-lfs filter-process
 	required = true
 [user]
-	name = "Gabriel \"Snywy\" Furtado"
+	name = Sny
 	email = "gfcleao@gmail.com"

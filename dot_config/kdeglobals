@@ -177,7 +177,7 @@ EnableRemoteFolderThumbnail=false
 MaximumRemoteSize=0
 
 [Sounds]
-Enable=false
+Theme=bigsur
 
 [WM]
 activeBackground=48,35,30
