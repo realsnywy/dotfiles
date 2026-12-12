@@ -9,6 +9,9 @@ Rows=2
 [Effect-overview]
 BorderActivate=9
 
+[ModifierOnlyShortcuts]
+Meta=org.kde.plasmashell,/PlasmaShell,org.kde.PlasmaShell,activateLauncherMenu
+
 [NightColor]
 Active=true
 

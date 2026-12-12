@@ -15,8 +15,8 @@ PreviewImage=/usr/share/wallpapers/cachyos-wallpapers/north.png
 SlidePaths=/usr/share/wallpapers/
 
 [Containments][43]
-ItemGeometries-1920x1080=Applet-106:864,304,608,176,0;Applet-108:1024,480,288,272,0;
-ItemGeometriesHorizontal=Applet-106:864,304,608,176,0;Applet-108:1024,480,288,272,0;
+ItemGeometries-1920x1080=Applet-106:864,304,608,176,0;Applet-108:1024,480,288,272,0;Applet-117:1472,0,448,960,0;
+ItemGeometriesHorizontal=Applet-106:864,304,608,176,0;Applet-108:1024,480,288,272,0;Applet-117:1472,0,448,960,0;
 activityId=598b518b-2c14-44ee-8dcd-b573f85f82f9
 formfactor=0
 immutability=1
@@ -60,6 +60,33 @@ randomize=false
 
 [Containments][43][Applets][108][Configuration][Paths]
 pathList={"path":"file:///home/snywy/Pictures/YCH.png"\\,"type":"file"}
+
+[Containments][43][Applets][117]
+immutability=1
+plugin=luisbocanegra.audio.visualizer
+
+[Containments][43][Applets][117][Configuration]
+popupHeight=375
+popupWidth=525
+
+[Containments][43][Applets][117][Configuration][ConfigDialog]
+DialogHeight=837
+DialogWidth=1228
+
+[Containments][43][Applets][117][Configuration][General]
+barColors={"enabled":false,"lightness":0.5,"saturation":0.5,"alpha":1,"systemColor":"highlightColor","systemColorSet":"Window","custom":"#013eff","list":["#ED8796","#A6DA95","#EED49F","#8AADF4","#F5BDE6","#8BD5CA","#f5a97f"],"reverseList":false,"followColor":0,"saturationEnabled":false,"lightnessEnabled":false,"sourceType":1,"smoothGradient":true,"colorsOrientation":0,"image":{"source":"","fillMode":2},"hueStart":0,"hueEnd":360}
+barGap=3
+barWidth=3
+blockHeight=3
+blockSpacing=3
+desktopWidgetBg=4
+disableLeftClick=true
+hideToolTip=true
+inactiveBlockColors={"enabled":false,"lightness":0.5,"saturation":0.5,"alpha":0.3,"systemColor":"textColor","systemColorSet":"Window","custom":"#013eff","list":["#ED8796","#A6DA95","#EED49F","#8AADF4","#F5BDE6","#8BD5CA","#f5a97f"],"reverseList":false,"followColor":0,"saturationEnabled":false,"lightnessEnabled":false,"sourceType":1,"smoothGradient":true,"colorsOrientation":0,"image":{"source":"","fillMode":2},"hueStart":0,"hueEnd":360}
+orientation=3
+pauseOnMaximizedWindow=true
+visualizerStyle=2
+waveFillColors={"enabled":false,"lightness":0.5,"saturation":0.5,"alpha":0.3,"systemColor":"highlightColor","systemColorSet":"Window","custom":"#013eff","list":["#ED8796","#A6DA95","#EED49F","#8AADF4","#F5BDE6","#8BD5CA","#f5a97f"],"reverseList":false,"followColor":0,"saturationEnabled":false,"lightnessEnabled":false,"sourceType":7,"smoothGradient":true,"colorsOrientation":0,"image":{"source":"","fillMode":2},"hueStart":0,"hueEnd":360}
 
 [Containments][43][ConfigDialog]
 DialogHeight=630
@@ -162,10 +189,6 @@ DialogWidth=810
 [Containments][46][Applets][113][Shortcuts]
 global=Meta+Shift+C
 
-[Containments][46][Applets][115]
-immutability=1
-plugin=org.kde.plasma.appmenu
-
 [Containments][46][Applets][116]
 immutability=1
 plugin=org.kde.milou
@@ -181,7 +204,7 @@ plugin=org.kde.windowtitle
 [Containments][46][Applets][80][Configuration][Appearance]
 activityIcon=false
 altTxt=sny-book
-customIcon=org.cachyos.hello
+customIcon=/home/snywy/Pictures/Mintheon.svg
 isBold=true
 txt=%a
 
@@ -198,7 +221,7 @@ immutability=1
 plugin=plasmusic-toolbar
 
 [Containments][46][Applets][82][Configuration]
-popupHeight=438
+popupHeight=454
 popupWidth=300
 
 [Containments][46][Applets][82][Configuration][ConfigDialog]
@@ -294,13 +317,13 @@ DialogWidth=810
 [Containments][46][Applets][85][General]
 disabledStatusNotifiers=KClock daemon
 extraItems=org.kde.plasma.cameraindicator,org.kde.plasma.devicenotifier,org.kde.plasma.notifications,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kscreen,org.kde.kdeconnect,org.kde.plasma.networkmanagement,org.kde.plasma.battery,org.kde.plasma.clipboard,org.kde.plasma.kclock_1x2
-hiddenItems=chrome_status_icon_1@sharescreen,xdg-desktop-portal-kde,steam,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kscreen,org.kde.kdeconnect,org.kde.plasma.clipboard,Sunshine,chrome_status_icon_1@lm-studio,qBittorrent,WiVRn,Stud,spotifast,zapfast,materialgram,1,obs,vlc,discord_status_icon_1,tray-icon tray app 64512-1,tray-icon tray app 117211-1,tray-icon tray app 122205-1,tray-icon tray app 6603-1,tray-icon tray app 4828-1,tray-icon tray app 12122-1,tray-icon tray app 50974-1,tray-icon tray app 141906-1,main-tray,tray-icon tray app 7015-1,tray-icon tray app 9266-1,tray-icon tray app 2466-1
+hiddenItems=chrome_status_icon_1@sharescreen,xdg-desktop-portal-kde,steam,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.kscreen,org.kde.kdeconnect,org.kde.plasma.clipboard,Sunshine,chrome_status_icon_1@lm-studio,qBittorrent,WiVRn,Stud,spotifast,zapfast,materialgram,1,obs,vlc,discord_status_icon_1,tray-icon tray app 64512-1,tray-icon tray app 117211-1,tray-icon tray app 122205-1,tray-icon tray app 6603-1,tray-icon tray app 4828-1,tray-icon tray app 12122-1,tray-icon tray app 50974-1,tray-icon tray app 141906-1,main-tray,tray-icon tray app 7015-1,tray-icon tray app 9266-1,tray-icon tray app 2466-1,unityhub_status_icon_1,tray-icon tray app 7057-1,discord
 iconSpacing=1
 knownItems=org.kde.kdeconnect,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.plasma.keyboardindicator,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume,org.kde.plasma.kclock_1x2
 shownItems=org.kde.plasma.volume,org.kde.plasma.networkmanagement,org.kde.plasma.battery
 
 [Containments][46][General]
-AppletOrder=80;115;81;82;83;84;113;85;105;116;103;104
+AppletOrder=80;81;82;83;84;113;85;105;116;103;104
 
 [Containments][72]
 activityId=
@@ -331,11 +354,11 @@ favoritesPortedToKAstats=true
 headerActionsMigrated=true
 hoverAnimation=0
 iconMigratedFrom17=true
-knownApps=affinity.desktop,Alacritty.desktop,alcom.desktop,org.kde.ark.desktop,armorpaint.desktop,audacious.desktop,audacity.desktop,bigpemu.desktop,blender.desktop,com.usebottles.bottles.desktop,brave-origin.desktop,btop.desktop,btrfs-assistant.desktop,arch-update.desktop,cachyos-hello.desktop,org.cachyos.KernelManager.desktop,cachyos-pi.desktop,clonehero.desktop,cmake-gui.desktop,deadbeef.desktop,discord.desktop,org.kde.dolphin.desktop,dolphin-emu.desktop,org.kartkrew.RingRacers.desktop,duckstation.desktop,org.kde.plasma.emojier.desktop,io.github.Faugus.faugus-launcher.desktop,org.kde.filelight.desktop,flycast.desktop,gmic_qt.desktop,github-desktop.desktop,org.godotengine.Godot.desktop,io.github.benjamimgois.goverlay.desktop,org.kde.gwenview.desktop,fr.handbrake.ghb.desktop,lstopo.desktop,org.kde.haruna.desktop,com.heroicgameslauncher.hgl.desktop,horizon-launcher.desktop,com.hypixel.HytaleLauncher.desktop,com.hypixel.HytaleLauncherAndNodeEditor.desktop,com.hypixel.HytaleNodeEditorOnly.desktop,yad-icon-browser.desktop,org.kde.kinfocenter.desktop,itgmania.desktop,org.kde.kate.desktop,org.kde.kcalc.desktop,org.kde.kdeconnect.app.desktop,org.kde.kdeconnect.sms.desktop,org.kde.partitionmanager.desktop,klassy-settings.desktop,org.kde.kolourpaint.desktop,org.kde.konsole.desktop,org.kde.krita.desktop,org.kde.kwalletmanager.desktop,org.kde.kwrite.desktop,lmstudio.desktop,net.lutris.Lutris.desktop,io.github.kukuruzka165.materialgram.desktop,org.gnome.Meld.desktop,org.kde.kmenuedit.desktop,micro.desktop,mpv.desktop,nvidia-settings.desktop,nvtop.desktop,com.obsproject.Studio.desktop,obsidian.desktop,onlyoffice-desktopeditors.desktop,jconsole-java25-openjdk.desktop,jshell-java25-openjdk.desktop,osc-dreamchatbox.desktop,osu-lazer.desktop,parsecd.desktop,pcsx2.desktop,PPSSPPSDL.desktop,org.prismlauncher.PrismLauncher.desktop,proton.vpn.app.gtk.desktop,protontricks.desktop,pureref.desktop,org.qbittorrent.qBittorrent.desktop,assistant.desktop,qdbusviewer.desktop,linguist.desktop,qv4l2.desktop,qvidcap.desktop,designer.desktop,com.raspberrypi.rpi-imager.desktop,renoise.desktop,org.cachyos.scx-manager.desktop,scrcpy.desktop,scrcpy-console.desktop,kde-material-you-colors-screenshot-helper.desktop,com.shellyorg.shelly.desktop,signal.desktop,sonic3air.desktop,srb2.desktop,srb2-opengl.desktop,srb2kart-opengl.desktop,srb2kart.desktop,org.kde.spectacle.desktop,spotifast.desktop,spotify.desktop,steam.desktop,io.github.catpieleaf.Stud.desktop,dev.lizardbyte.app.Sunshine.desktop,sm64coopdx.desktop,supertuxkart.desktop,org.kde.plasma-systemmonitor.desktop,systemsettings.desktop,unityhub.desktop,io.github.hedge_dev.unleashedrecomp.desktop,vim.desktop,virt-manager.desktop,com.microsoft.VSCode.desktop,org.pulseaudio.pavucontrol.desktop,wayvr.desktop,winetricks.desktop,io.github.wivrn.wivrn.desktop,com.github.xournalpp.xournalpp.desktop,yad-settings.desktop,zapfast.desktop,sharescreen.desktop,PCSX2.desktop,io.github.sonicnext_dev.marathonrecomp.desktop,io.github.zortos293.lichii.desktop,ai.storyteller.vectorcraft.desktop,org.inkscape.Inkscape.desktop,FireAlpaca.desktop,libreoffice-startcenter.desktop,io.github.eugeniosegala.mako.uninstaller.desktop,ai.storyteller.photocraft.desktop,Affinity.desktop,sunbird.desktop,ytm-rs.desktop,vscodium-wayland.desktop,org.duckstation.DuckStation.desktop,Amiberry.desktop,epic-games-launcher.desktop,cemu.desktop,android-studio.desktop
-launchCounts=Affinity.desktop=6,Amiberry.desktop=1,FireAlpaca.desktop=2,PCSX2.desktop=2,ai.storyteller.photocraft.desktop=1,ai.storyteller.vectorcraft.desktop=1,android-studio.desktop=1,bigpemu.desktop=5,brave-origin.desktop=1,btop.desktop=1,btrfs-assistant.desktop=1,cachyos-pi.desktop=1,cemu.desktop=1,clonehero.desktop=2,com.github.xournalpp.xournalpp.desktop=1,com.usebottles.bottles.desktop=4,deadbeef.desktop=1,dolphin-emu.desktop=3,epic-games-launcher.desktop=1,flycast.desktop=1,io.github.benjamimgois.goverlay.desktop=1,io.github.catpieleaf.Stud.desktop=1,io.github.eugeniosegala.mako.uninstaller.desktop=2,io.github.sonicnext_dev.marathonrecomp.desktop=4,io.github.zortos293.lichii.desktop=2,libreoffice-startcenter.desktop=2,lmstudio.desktop=1,onlyoffice-desktopeditors.desktop=1,org.cachyos.KernelManager.desktop=1,org.cachyos.scx-manager.desktop=1,org.duckstation.DuckStation.desktop=5,org.godotengine.Godot.desktop=1,org.inkscape.Inkscape.desktop=1,org.kde.filelight.desktop=1,org.kde.krita.desktop=1,org.kde.plasma-systemmonitor.desktop=1,org.prismlauncher.PrismLauncher.desktop=2,osc-dreamchatbox.desktop=1,osu-lazer.desktop=1,sharescreen.desktop=8,sm64coopdx.desktop=1,steam.desktop=1,sunbird.desktop=2,systemsettings.desktop=1,virt-manager.desktop=1,vscodium-wayland.desktop=1,ytm-rs.desktop=1
+knownApps=affinity.desktop,Alacritty.desktop,alcom.desktop,org.kde.ark.desktop,armorpaint.desktop,audacious.desktop,audacity.desktop,bigpemu.desktop,blender.desktop,com.usebottles.bottles.desktop,brave-origin.desktop,btop.desktop,btrfs-assistant.desktop,arch-update.desktop,cachyos-hello.desktop,org.cachyos.KernelManager.desktop,cachyos-pi.desktop,clonehero.desktop,cmake-gui.desktop,deadbeef.desktop,discord.desktop,org.kde.dolphin.desktop,dolphin-emu.desktop,org.kartkrew.RingRacers.desktop,duckstation.desktop,org.kde.plasma.emojier.desktop,io.github.Faugus.faugus-launcher.desktop,org.kde.filelight.desktop,flycast.desktop,gmic_qt.desktop,github-desktop.desktop,org.godotengine.Godot.desktop,io.github.benjamimgois.goverlay.desktop,org.kde.gwenview.desktop,fr.handbrake.ghb.desktop,lstopo.desktop,org.kde.haruna.desktop,com.heroicgameslauncher.hgl.desktop,horizon-launcher.desktop,com.hypixel.HytaleLauncher.desktop,com.hypixel.HytaleLauncherAndNodeEditor.desktop,com.hypixel.HytaleNodeEditorOnly.desktop,yad-icon-browser.desktop,org.kde.kinfocenter.desktop,itgmania.desktop,org.kde.kate.desktop,org.kde.kcalc.desktop,org.kde.kdeconnect.app.desktop,org.kde.kdeconnect.sms.desktop,org.kde.partitionmanager.desktop,klassy-settings.desktop,org.kde.kolourpaint.desktop,org.kde.konsole.desktop,org.kde.krita.desktop,org.kde.kwalletmanager.desktop,org.kde.kwrite.desktop,lmstudio.desktop,net.lutris.Lutris.desktop,io.github.kukuruzka165.materialgram.desktop,org.gnome.Meld.desktop,org.kde.kmenuedit.desktop,micro.desktop,mpv.desktop,nvidia-settings.desktop,nvtop.desktop,com.obsproject.Studio.desktop,obsidian.desktop,onlyoffice-desktopeditors.desktop,jconsole-java25-openjdk.desktop,jshell-java25-openjdk.desktop,osc-dreamchatbox.desktop,osu-lazer.desktop,parsecd.desktop,pcsx2.desktop,PPSSPPSDL.desktop,org.prismlauncher.PrismLauncher.desktop,proton.vpn.app.gtk.desktop,protontricks.desktop,pureref.desktop,org.qbittorrent.qBittorrent.desktop,assistant.desktop,qdbusviewer.desktop,linguist.desktop,qv4l2.desktop,qvidcap.desktop,designer.desktop,com.raspberrypi.rpi-imager.desktop,renoise.desktop,org.cachyos.scx-manager.desktop,scrcpy.desktop,scrcpy-console.desktop,kde-material-you-colors-screenshot-helper.desktop,com.shellyorg.shelly.desktop,signal.desktop,sonic3air.desktop,srb2.desktop,srb2-opengl.desktop,srb2kart-opengl.desktop,srb2kart.desktop,org.kde.spectacle.desktop,spotifast.desktop,spotify.desktop,steam.desktop,io.github.catpieleaf.Stud.desktop,dev.lizardbyte.app.Sunshine.desktop,sm64coopdx.desktop,supertuxkart.desktop,org.kde.plasma-systemmonitor.desktop,systemsettings.desktop,unityhub.desktop,io.github.hedge_dev.unleashedrecomp.desktop,vim.desktop,virt-manager.desktop,com.microsoft.VSCode.desktop,org.pulseaudio.pavucontrol.desktop,wayvr.desktop,winetricks.desktop,io.github.wivrn.wivrn.desktop,com.github.xournalpp.xournalpp.desktop,yad-settings.desktop,zapfast.desktop,sharescreen.desktop,PCSX2.desktop,io.github.sonicnext_dev.marathonrecomp.desktop,io.github.zortos293.lichii.desktop,ai.storyteller.vectorcraft.desktop,org.inkscape.Inkscape.desktop,FireAlpaca.desktop,libreoffice-startcenter.desktop,io.github.eugeniosegala.mako.uninstaller.desktop,ai.storyteller.photocraft.desktop,Affinity.desktop,sunbird.desktop,ytm-rs.desktop,vscodium-wayland.desktop,org.duckstation.DuckStation.desktop,Amiberry.desktop,epic-games-launcher.desktop,cemu.desktop,android-studio.desktop,Metrolist.desktop,subcraft.desktop,org.kinoklip.Kinoklip.desktop,idea.desktop,DaVinciResolve.desktop,org.zdoom.UZDoom.desktop
+launchCounts=Affinity.desktop=6,Amiberry.desktop=1,DaVinciResolve.desktop=1,FireAlpaca.desktop=2,Metrolist.desktop=1,PCSX2.desktop=2,ai.storyteller.photocraft.desktop=1,ai.storyteller.vectorcraft.desktop=1,android-studio.desktop=2,audacity.desktop=1,bigpemu.desktop=5,brave-origin.desktop=1,btop.desktop=1,btrfs-assistant.desktop=1,cachyos-pi.desktop=1,cemu.desktop=1,clonehero.desktop=2,com.github.xournalpp.xournalpp.desktop=1,com.usebottles.bottles.desktop=4,deadbeef.desktop=2,dolphin-emu.desktop=3,epic-games-launcher.desktop=1,flycast.desktop=1,idea.desktop=1,io.github.benjamimgois.goverlay.desktop=1,io.github.catpieleaf.Stud.desktop=1,io.github.eugeniosegala.mako.uninstaller.desktop=2,io.github.sonicnext_dev.marathonrecomp.desktop=4,io.github.zortos293.lichii.desktop=2,libreoffice-startcenter.desktop=2,lmstudio.desktop=1,onlyoffice-desktopeditors.desktop=1,org.cachyos.KernelManager.desktop=1,org.cachyos.scx-manager.desktop=1,org.duckstation.DuckStation.desktop=5,org.godotengine.Godot.desktop=1,org.inkscape.Inkscape.desktop=1,org.kde.filelight.desktop=2,org.kde.krita.desktop=1,org.kde.plasma-systemmonitor.desktop=2,org.kinoklip.Kinoklip.desktop=1,org.prismlauncher.PrismLauncher.desktop=2,org.zdoom.UZDoom.desktop=1,osc-dreamchatbox.desktop=1,osu-lazer.desktop=1,sharescreen.desktop=8,sm64coopdx.desktop=1,steam.desktop=1,subcraft.desktop=6,sunbird.desktop=2,systemsettings.desktop=2,virt-manager.desktop=3,vscodium-wayland.desktop=1,ytm-rs.desktop=1
 openCategoryOnHover=true
 powerButtonsMigrated=true
-recentApps=org.kde.filelight.desktop,com.github.xournalpp.xournalpp.desktop,com.usebottles.bottles.desktop,android-studio.desktop,org.godotengine.Godot.desktop
+recentApps=org.zdoom.UZDoom.desktop,systemsettings.desktop,DaVinciResolve.desktop,idea.desktop,android-studio.desktop
 showNewAppBadge=false
 sortMode=0
 useCustomButtonImage=true

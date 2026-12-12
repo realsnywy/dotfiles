@@ -73,5 +73,7 @@ Word Completion Minimal Word Length=3
 Word Completion Remove Tail=true
 
 [MainWindow]
+1920x1080 screen: Height=571
+1920x1080 screen: Width=766
 2 screens: Height=885
 2 screens: Width=1432

@@ -20,6 +20,8 @@ Text Font Features=
 Word Wrap Marker=false
 
 [MainWindow]
+1920x1080 screen: Height=831
+1920x1080 screen: Width=1383
 2 screens: Height=724
 2 screens: Width=1106
 

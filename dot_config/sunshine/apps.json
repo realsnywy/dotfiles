@@ -67,42 +67,6 @@
             "image-path": "/home/snywy/.config/sunshine/grids/2486820.png"
         },
         {
-            "name": "Lil Gator Game",
-            "cmd": "steam -bigpicture steam://rungameid/1586800",
-            "output": "",
-            "detached": [],
-            "elevated": false,
-            "hidden": "true",
-            "wait-all": true,
-            "exit-timeout": 5,
-            "auto-detach": false,
-            "image-path": "/home/snywy/.config/sunshine/grids/1586800.png"
-        },
-        {
-            "name": "Bugsnax",
-            "cmd": "steam -bigpicture steam://rungameid/674140",
-            "output": "",
-            "detached": [],
-            "elevated": false,
-            "hidden": "true",
-            "wait-all": true,
-            "exit-timeout": 5,
-            "auto-detach": false,
-            "image-path": "/home/snywy/.config/sunshine/grids/674140.png"
-        },
-        {
-            "name": "R.E.P.O.",
-            "cmd": "steam -bigpicture steam://rungameid/3241660",
-            "output": "",
-            "detached": [],
-            "elevated": false,
-            "hidden": "true",
-            "wait-all": true,
-            "exit-timeout": 5,
-            "auto-detach": false,
-            "image-path": "/home/snywy/.config/sunshine/grids/3241660.png"
-        },
-        {
             "name": "VRChat",
             "cmd": "steam -bigpicture steam://rungameid/438100",
             "output": "",
@@ -151,18 +115,6 @@
             "image-path": "/home/snywy/.config/sunshine/grids/3146520.png"
         },
         {
-            "name": "Delivery & Beyond",
-            "cmd": "steam -bigpicture steam://rungameid/3376480",
-            "output": "",
-            "detached": [],
-            "elevated": false,
-            "hidden": "true",
-            "wait-all": true,
-            "exit-timeout": 5,
-            "auto-detach": false,
-            "image-path": "/home/snywy/.config/sunshine/grids/3376480.png"
-        },
-        {
             "name": "Big Walk",
             "cmd": "steam -bigpicture steam://rungameid/1478500",
             "output": "",
@@ -187,8 +139,8 @@
             "image-path": "/home/snywy/.config/sunshine/grids/550.png"
         },
         {
-            "name": "Half-Life",
-            "cmd": "steam -bigpicture steam://rungameid/70",
+            "name": "Insurgency",
+            "cmd": "steam -bigpicture steam://rungameid/222880",
             "output": "",
             "detached": [],
             "elevated": false,
@@ -196,19 +148,7 @@
             "wait-all": true,
             "exit-timeout": 5,
             "auto-detach": false,
-            "image-path": "/home/snywy/.config/sunshine/grids/70.png"
-        },
-        {
-            "name": "Quake II RTX",
-            "cmd": "steam -bigpicture steam://rungameid/1089130",
-            "output": "",
-            "detached": [],
-            "elevated": false,
-            "hidden": "true",
-            "wait-all": true,
-            "exit-timeout": 5,
-            "auto-detach": false,
-            "image-path": "/home/snywy/.config/sunshine/grids/1089130.png"
+            "image-path": "/home/snywy/.config/sunshine/grids/222880.png"
         }
     ]
 }

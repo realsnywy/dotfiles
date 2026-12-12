@@ -2,26 +2,26 @@
 LastUsedVersion=210800
 
 [Recent Files]
-File1[$e]=$HOME/Downloads/IMG-20261128-WA0000.jpg
-File10[$e]=$HOME/Pictures/Wallpapers/Snywy (Lockscreen).png
-File2[$e]=$HOME/rclone/dropbox/02_Projetos/Arte/Art Thingies/Neshyram/Astrakarma.svg
-File3[$e]=$HOME/rclone/dropbox/02_Projetos/Arte/Art Thingies/Neshyram/VTuber Logo.svg
-File4[$e]=$HOME/Downloads/proto/pfp.jpg
-File5[$e]=$HOME/Downloads/proto/pfp-sample.png
-File6[$e]=$HOME/Pictures/Snywy (Fursuit Ref).png
+File1[$e]=/mnt/sny-ssd/Sny's Files/Projects/VRChat/Snyver (Freakhound)/Assets/Avatars/Freakhound/Quest/Materials/FHAtlas_Normal.png
+File10[$e]=$HOME/IdeaProjects/MagicCube3D/screenshot.png
+File2[$e]=$HOME/Downloads/aaaaaa/FHBody_Normal_1001.png
+File3[$e]=/mnt/sny-ssd/Sny's Files/Projects/VRChat/Snyver (Freakhound)/Assets/Avatars/Freakhound/Quest/Materials/FHAtlas_BaseCombined.png
+File4[$e]=/mnt/sny-ssd/Sny's Files/Projects/VRChat/Snyver (Freakhound)/Assets/Polycrow/FH_Tanktop/TankTop_AlbedoTransparency.png
+File5[$e]=/mnt/sny-ssd/Sny's Files/Projects/VRChat/Snyver (Freakhound)/Assets/Polycrow/FH_CargoPants/BW/FH_CargoPants_BW_MetallicSmoothness.png
+File6[$e]=$HOME/Downloads/xxx/FH_CargoPants_Metallic.png
 File7[$e]=$HOME/Pictures/Ref Sheets/Snyver.png
-File8[$e]=$HOME/Pictures/Ref Sheets/Sny.png
-File9[$e]=$HOME/Pictures/Ref Sheets/Snywy.png
-Name1[$e]=IMG-20261128-WA0000.jpg
-Name10[$e]=Snywy (Lockscreen).png
-Name2[$e]=Astrakarma.svg
-Name3[$e]=VTuber Logo.svg
-Name4[$e]=pfp.jpg
-Name5[$e]=pfp-sample.png
-Name6[$e]=Snywy (Fursuit Ref).png
+File8[$e]=$HOME/Downloads/Prints antigas Roblox/RobloxScreenShot20221029_213802358.png
+File9[$e]=$HOME/Documents/GitHub/SSLS/src/icon.ico
+Name1[$e]=FHAtlas_Normal.png
+Name10[$e]=screenshot.png
+Name2[$e]=FHBody_Normal_1001.png
+Name3[$e]=FHAtlas_BaseCombined.png
+Name4[$e]=TankTop_AlbedoTransparency.png
+Name5[$e]=FH_CargoPants_BW_MetallicSmoothness.png
+Name6[$e]=FH_CargoPants_Metallic.png
 Name7[$e]=Snyver.png
-Name8[$e]=Sny.png
-Name9[$e]=Snywy.png
+Name8[$e]=RobloxScreenShot20221029_213802358.png
+Name9[$e]=icon.ico
 
 [SideBar]
 InformationSplitterSizes=208,247

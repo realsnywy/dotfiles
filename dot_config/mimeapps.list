@@ -112,3 +112,4 @@ application/afphoto=Affinity.desktop
 application/afdesign=Affinity.desktop
 application/afpub=Affinity.desktop
 x-scheme-handler/discord-424004941485572097=discord-424004941485572097.desktop
+x-scheme-handler/unityhub=unityhub.desktop

@@ -3,6 +3,8 @@ _k_friendly_name=Activity Manager
 switch-to-activity-598b518b-2c14-44ee-8dcd-b573f85f82f9=none,none,Switch to activity "Default"
 
 [KDE Keyboard Layout Switcher]
+Switch keyboard layout to English (US)=none,none,Switch keyboard layout to English (US)
+Switch keyboard layout to Portuguese (Brazil)=none,none,Switch keyboard layout to Portuguese (Brazil)
 Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,Switch to Last-Used Keyboard Layout
 Switch to Next Keyboard Layout=Meta+Alt+K,Meta+Alt+K,Switch to Next Keyboard Layout
 _k_friendly_name=Keyboard Layout Switcher
@@ -67,14 +69,14 @@ _toggle_virtualcam=none,none,Toggle Virtual Camera
 libobs.hide_scene_item.1.Audio=none,none,Hide 'Music' (Audio)
 libobs.hide_scene_item.1.BRB=none,none,Hide 'BRB Image' (BRB)
 libobs.hide_scene_item.1.Stream=none,none,Hide 'Alerts' (Stream)
-libobs.hide_scene_item.10.Desktop=none,none,Hide 'Gameplay' (Desktop)
+libobs.hide_scene_item.10.Desktop=none,none,Hide 'PNGTube' (Desktop)
 libobs.hide_scene_item.2.Audio=none,none,Hide 'Discord' (Audio)
 libobs.hide_scene_item.2.BRB=none,none,Hide 'Audio' (BRB)
 libobs.hide_scene_item.2.Desktop=none,none,Hide 'Screen' (Desktop)
 libobs.hide_scene_item.3.Audio=none,none,Hide 'Game' (Audio)
 libobs.hide_scene_item.3.Stream=none,none,Hide 'Audio' (Stream)
 libobs.hide_scene_item.4.Stream=none,none,Hide 'Chat' (Stream)
-libobs.hide_scene_item.5.Stream=none,none,Hide 'Gameplay' (Stream)
+libobs.hide_scene_item.5.Stream=none,none,Hide 'PNGTube' (Stream)
 libobs.hide_scene_item.6.Stream=none,none,Hide 'Mic' (Stream)
 libobs.hide_scene_item.8.Desktop=none,none,Hide 'Audio' (Desktop)
 libobs.hide_scene_item.9.Desktop=none,none,Hide 'Mic' (Desktop)
@@ -111,14 +113,14 @@ libobs.push-to-talk.Music=none,none,Push-to-talk (Music)
 libobs.show_scene_item.1.Audio=none,none,Show 'Music' (Audio)
 libobs.show_scene_item.1.BRB=none,none,Show 'BRB Image' (BRB)
 libobs.show_scene_item.1.Stream=none,none,Show 'Alerts' (Stream)
-libobs.show_scene_item.10.Desktop=none,none,Show 'Gameplay' (Desktop)
+libobs.show_scene_item.10.Desktop=none,none,Show 'PNGTube' (Desktop)
 libobs.show_scene_item.2.Audio=none,none,Show 'Discord' (Audio)
 libobs.show_scene_item.2.BRB=none,none,Show 'Audio' (BRB)
 libobs.show_scene_item.2.Desktop=none,none,Show 'Screen' (Desktop)
 libobs.show_scene_item.3.Audio=none,none,Show 'Game' (Audio)
 libobs.show_scene_item.3.Stream=none,none,Show 'Audio' (Stream)
 libobs.show_scene_item.4.Stream=none,none,Show 'Chat' (Stream)
-libobs.show_scene_item.5.Stream=none,none,Show 'Gameplay' (Stream)
+libobs.show_scene_item.5.Stream=none,none,Show 'PNGTube' (Stream)
 libobs.show_scene_item.6.Stream=none,none,Show 'Mic' (Stream)
 libobs.show_scene_item.8.Desktop=none,none,Show 'Audio' (Desktop)
 libobs.show_scene_item.9.Desktop=none,none,Show 'Mic' (Desktop)
@@ -128,6 +130,12 @@ libobs.unmute.Discord=none,none,Unmute (Discord)
 libobs.unmute.Game=none,none,Unmute (Game)
 libobs.unmute.Mic=none,none,Unmute (Mic)
 libobs.unmute.Music=none,none,Unmute (Music)
+
+[discord]
+_k_friendly_name=Discord
+discord-toggle-deafen=Alt+[,Alt+],Toggle Deafen
+discord-toggle-mute=Alt+ោ,Alt+[,Toggle Mute
+discord-toggle-streamer-mode=Ctrl+Alt+S,Ctrl+Alt+S,Toggle Streamer Mode
 
 [kmix]
 _k_friendly_name=Audio Volume
@@ -172,7 +180,7 @@ MoveZoomDown=none,none,Move Zoomed Area Downwards
 MoveZoomLeft=none,none,Move Zoomed Area to Left
 MoveZoomRight=none,none,Move Zoomed Area to Right
 MoveZoomUp=none,none,Move Zoomed Area Upwards
-Overview=Meta+W,Meta+W,Toggle Overview
+Overview=Meta+W\tMeta+Tab,Meta+W,Toggle Overview
 Setup Window Shortcut=none,none,Setup Window Shortcut
 Show Desktop=Meta+D,Meta+D,Peek at Desktop
 Switch One Desktop Down=Meta+Ctrl+Down,Meta+Ctrl+Down,Switch One Desktop Down
@@ -227,7 +235,7 @@ Switch to Screen to the Right=none,none,Switch to Screen to the Right
 Toggle Night Color=none,none,Suspend/Resume Night Light
 Toggle Show Compositing=none,none,Toggle “Show Compositing” effect
 Toggle Window Raise/Lower=none,none,Toggle Window Raise/Lower
-Walk Through Windows=Alt+Tab\tMeta+Tab,Alt+Tab\tMeta+Tab,Walk Through Windows
+Walk Through Windows=Alt+Tab,Alt+Tab\tMeta+Tab,Walk Through Windows
 Walk Through Windows (Reverse)=Alt+Shift+Tab\tMeta+Shift+Tab,Alt+Shift+Tab\tMeta+Shift+Tab,Walk Through Windows (Reverse)
 Walk Through Windows Alternative=none,none,Walk Through Windows Alternative
 Walk Through Windows Alternative (Reverse)=none,none,Walk Through Windows Alternative (Reverse)
@@ -246,10 +254,10 @@ Window Fullscreen=none,none,Make Window Fullscreen
 Window Grow Horizontal=none,none,Expand Window Horizontally
 Window Grow Vertical=none,none,Expand Window Vertically
 Window Lower=none,none,Lower Window
-Window Maximize=Meta+PgUp,Meta+PgUp,Maximize Window
+Window Maximize=Meta+Up\tMeta+PgUp,Meta+PgUp,Maximize Window
 Window Maximize Horizontal=none,none,Maximize Window Horizontally
 Window Maximize Vertical=none,none,Maximize Window Vertically
-Window Minimize=Meta+PgDown,Meta+PgDown,Minimize Window
+Window Minimize=Meta+Down\tMeta+PgDown,Meta+PgDown,Minimize Window
 Window Move=none,none,Move Window
 Window Move Center=none,none,Move Window to the Center
 Window No Border=none,none,Toggle Window Titlebar and Frame
@@ -267,12 +275,12 @@ Window Pack Down=none,none,Move Window Down
 Window Pack Left=none,none,Move Window Left
 Window Pack Right=none,none,Move Window Right
 Window Pack Up=none,none,Move Window Up
-Window Quick Tile Bottom=Meta+Down,Meta+Down,Quick Tile Window to the Bottom
+Window Quick Tile Bottom=Meta+Shift+Down,Meta+Down,Quick Tile Window to the Bottom
 Window Quick Tile Bottom Left=none,none,Quick Tile Window to the Bottom Left
 Window Quick Tile Bottom Right=none,none,Quick Tile Window to the Bottom Right
 Window Quick Tile Left=Meta+Left,Meta+Left,Quick Tile Window to the Left
 Window Quick Tile Right=Meta+Right,Meta+Right,Quick Tile Window to the Right
-Window Quick Tile Top=Meta+Up,Meta+Up,Quick Tile Window to the Top
+Window Quick Tile Top=Meta+Shift+Up,Meta+Up,Quick Tile Window to the Top
 Window Quick Tile Top Left=none,none,Quick Tile Window to the Top Left
 Window Quick Tile Top Right=none,none,Quick Tile Window to the Top Right
 Window Raise=none,none,Raise Window
@@ -325,33 +333,33 @@ view_zoom_out=Meta+-,Meta+-,Zoom Out
 
 [kwin][$InverseAction]
 Cycle Overview Opposite=Cycle Overview
-Decrease Opacity=Increase Opacity
-MoveZoomRight=MoveZoomLeft
-MoveZoomUp=MoveZoomDown
-Switch One Desktop Down=Switch One Desktop Up
+Increase Opacity=Decrease Opacity
+MoveZoomDown=MoveZoomUp
+MoveZoomLeft=MoveZoomRight
+Switch One Desktop Up=Switch One Desktop Down
 Switch One Desktop to the Left=Switch One Desktop to the Right
 Switch Window Down=Switch Window Up
-Switch Window Right=Switch Window Left
+Switch Window Left=Switch Window Right
+Switch to Next Screen=Switch to Previous Screen
 Switch to Previous Desktop=Switch to Next Desktop
-Switch to Previous Screen=Switch to Next Screen
-Switch to Screen Above=Switch to Screen Below
+Switch to Screen Below=Switch to Screen Above
 Switch to Screen to the Right=Switch to Screen to the Left
-Walk Through Windows (Reverse)=Walk Through Windows
+Walk Through Windows=Walk Through Windows (Reverse)
 Walk Through Windows Alternative (Reverse)=Walk Through Windows Alternative
 Walk Through Windows of Current Application=Walk Through Windows of Current Application (Reverse)
 Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
 Window Grow Horizontal=Window Shrink Horizontal
-Window Grow Vertical=Window Shrink Vertical
 Window Lower=Window Raise
 Window One Desktop Up=Window One Desktop Down
 Window One Desktop to the Right=Window One Desktop to the Left
 Window One Screen Down=Window One Screen Up
 Window One Screen to the Right=Window One Screen to the Left
 Window Pack Down=Window Pack Up
-Window Pack Right=Window Pack Left
+Window Pack Left=Window Pack Right
+Window Shrink Vertical=Window Grow Vertical
+Window to Next Desktop=Window to Previous Desktop
 Window to Next Screen=Window to Previous Screen
-Window to Previous Desktop=Window to Next Desktop
-view_zoom_out=view_zoom_in
+view_zoom_in=view_zoom_out
 
 [mediacontrol]
 _k_friendly_name=Media Controller
@@ -387,7 +395,7 @@ powerProfile=Battery\tMeta+B,Battery\tMeta+B,Switch Power Profile
 [plasmashell]
 Slideshow Wallpaper Next Image=none,none,Next Wallpaper Image
 _k_friendly_name=plasmashell
-activate application launcher=Alt+F1,Meta\tAlt+F1,Activate Application Launcher
+activate application launcher=Meta\tAlt+F1,Meta\tAlt+F1,Activate Application Launcher
 activate next task manager entry=Meta+Ctrl+PgDown,Meta+Ctrl+PgDown,Activate Next Task Manager Entry
 activate previous task manager entry=Meta+Ctrl+PgUp,Meta+Ctrl+PgUp,Activate Previous Task Manager Entry
 activate task manager entry 1=Meta+1,Meta+1,Activate Task Manager Entry 1
@@ -422,4 +430,12 @@ switch to previous activity=none,none,Switch to Previous Activity
 toggle do not disturb=none,none,Toggle do not disturb
 
 [services][org.kde.krunner.desktop]
-_launch=Meta\tSearch\tAlt+Space\tAlt+F2
+_launch=Search\tAlt+Space\tAlt+F2\tMeta+R
+
+[services][org.kde.plasma-systemmonitor.desktop]
+_launch=Ctrl+Shift+Esc
+
+[services][org.kde.spectacle.desktop]
+RecordRegion=Meta+Shift+R
+RectangularRegionScreenShot=Meta+Shift+S\tMeta+Shift+Print
+_launch=Print

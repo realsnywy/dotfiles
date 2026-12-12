@@ -1,8 +1,14 @@
 [Annotations]
-annotationToolType=3
+annotationToolType=5
+
+[General]
+clipboardGroup=PostScreenshotCopyImage
+launchAction=UseLastUsedCapturemode
+rememberSelectionRect=Never
+useReleaseToCapture=true
 
 [ImageSave]
-lastImageSaveLocation=file:///home/snywy/Pictures/Screenshots/Screenshot_20261203_192124.png
+lastImageSaveLocation=file:///home/snywy/Pictures/Screenshots/Screenshot_20261210_220205.png
 translatedScreenshotsFolder=Screenshots
 
 [VideoSave]
